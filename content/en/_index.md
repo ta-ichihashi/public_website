@@ -39,6 +39,7 @@ content_blocks:
 
 {{< badge title="Nov. 28 2026" >}}
 
+* Accommodation reservations for the facilities listed below have already opened on booking websites. We recommend making your reservation as early as possible to secure your preferred accommodation. [ACCOMMODATION DIRECTORY](travel/accommodation_directory.md)
 * Registration information for the [Wide-Area Shuttle Bus](travel/wide_area_shuttle_bus.md) has been posted. Registration is now open via IOF Eventor.
 * Update info [distance from each access point to the race start](travel/transportation#distance-from-each-access-point-to-the-race-start)
 * Posted event at the [Pre event at Mt.Fuji Chldrens World](/joint_events/orienteering_in_japan/event2) on Orienteering in Japan.
