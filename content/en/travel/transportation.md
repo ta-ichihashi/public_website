@@ -91,6 +91,47 @@ Official Bus Route<br>
     id="accommodation_information" 
 >}}
 
+---
+
+The WMG/WMOC2027 Kansai Orienteering competition will be held in Yabu City, Kami Town, and Kamikawa Town in Hyogo Prefecture, which will serve as the host city and towns.
+As the competition venues and accommodation areas are spread over a wide region, the organiser will provide official bus services to connect these locations.
+ 
+As we have already provided an overview, we have now compiled detailed operational plans (routes, number of services, travel time, etc.) for each key railway station and accommodation site. For your reference, we have also included train timetable and a list of available accommodation.
+Please refer to these information as you plan your trip.
+ 
+The operational plans are based on the following:
+・    Use of the official bus service is limited to those who have registered in advance.
+Registration deadline : 28 February, 2027.
+・    On competition days, the first bus will be scheduled to arrive at the competition venue 60 to 90 minutes before the start of the race.
+・    Buses will depart at their scheduled times. If the number of participants on a designated bus exceeds its capacity, additional buses will be provided.
+ 
+Please note that the official bus schedules are subject to change.
+
+Accommodation and Transportation in Yabu City (Yoka and Hachi-Kogen)<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/Accommodation&Transport_Yabu City.pdf" 
+    title="Download" 
+    id="Yabu" 
+>}}
+
+Accommodation and Transportation in the KASUMI Area<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/Accommodation&Transport_Kasumi.pdf" 
+    title="Download" 
+    id="Kasumi" 
+>}}
+
+Accommodation and Transportation in the Hachikita Area<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/Accommodation&Transport_Hachikita.pdf" 
+    title="Download" 
+    id="Hachikita" 
+>}}
+
+---
 ## Distance from each access point to the race start
 
 **Walking time to the starting area (in minutes)**
