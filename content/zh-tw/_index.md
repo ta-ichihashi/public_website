@@ -37,6 +37,10 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-07" >}}
+
+* 於「Orienteering in Japan」發布了[京都寶池 TrailO](/joint_events/orienteering_in_japan/event3)的活動資訊。
+
 {{< badge title="2026-11-28" >}}
 
 * 已發布[廣域接駁巴士](travel/wide_area_shuttle_bus.md)的報名資訊，目前正透過 IOF Eventor 開放報名中。

@@ -37,6 +37,11 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+
+{{< badge title="2026-12-07" >}}
+
+* Orienteering in Japanに[京都宝ヶ池 TrailO](/joint_events/orienteering_in_japan/event3)を登録しました。
+
 {{< badge title="2026年11月28日" >}}
 
 * [広域シャトルバス](travel/wide_area_shuttle_bus.md) の受付案内を掲載しました。IOF Eventorから受付中です。
