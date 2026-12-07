@@ -37,6 +37,10 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-07" >}}
+
+* 於「Orienteering in Japan」發布了[京都寶池 TrailO](/joint_events/orienteering_in_japan/event3)的活動資訊。
+
 {{< badge title="2026-11-28" >}}
 
 * 以下住宿设施的预订已在各大订房网站开放，建议尽早预订。[住宿指南](travel/accommodation_directory.md)

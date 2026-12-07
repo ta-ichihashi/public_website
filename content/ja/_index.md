@@ -37,6 +37,11 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+
+{{< badge title="2026-12-07" >}}
+
+* Orienteering in Japanに[京都宝ヶ池 TrailO](/joint_events/orienteering_in_japan/event3)を登録しました。
+
 {{< badge title="2026年11月28日" >}}
 * [宿泊施設一覧](travel/accommodation_directory.md)に掲載している宿泊施設については、既に各宿泊予約サイトで予約受付が開始されています。ご希望の宿泊施設を確保するためにも、お早めのご予約をおすすめします。
 * [広域シャトルバス](travel/wide_area_shuttle_bus.md) の受付案内を掲載しました。IOF Eventorから受付中です。
