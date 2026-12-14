@@ -112,43 +112,49 @@ Please note that the official bus schedules are subject to change.
 ### Official Bus Route
 
 {{< fas file-pdf fa-2xl >}}
-
 {{< pdf-modal
-    file="/Transportation within the competition host region.pdf"
+    file="/Transportation within the competition host region_Ver2.pdf"
     title="Download"
     id="official_bus_route"
 >}}
 
 ---
-
 ## Accommodation and Transportation Summary by Area
 
-Accommodation and Transportation in Yabu City (Yoka and Hachi-Kogen)<br>
+For participants staying in the Yoka and Yabu area, as well as participants using JR Yoka Station<br>
 {{< fas file-pdf fa-2xl >}}
 {{< pdf-modal 
- file="/Accommodation&Transport_Yabu City.pdf" 
+ file="/OfficialBusInformation_Yoka_1212(en).pdf" 
     title="Download" 
-    id="Yabu" 
+    id="OfficialBusInformation_Yoka_1212(en)"
 >}}
 
-Accommodation and Transportation in the KASUMI Area<br>
+For participants staying in the Hachi Kogen Area<br>
 {{< fas file-pdf fa-2xl >}}
 {{< pdf-modal 
- file="/Accommodation&Transport_Kasumi.pdf" 
+ file="/OfficialBusInformation_HachiKogen_1212(en).pdf" 
     title="Download" 
-    id="Kasumi" 
+    id="OfficialBusInformation_HachiKogen_1212(en)"
 >}}
 
-Accommodation and Transportation in the Hachikita Area<br>
+For participants staying in the Kasumi area, Kami Town, and using JR Kasumi Station<br>
 {{< fas file-pdf fa-2xl >}}
 {{< pdf-modal 
- file="/Accommodation&Transport_Hachikita.pdf" 
+ file="/OfficialBusInformation_Kasumi_1212(en).pdf" 
     title="Download" 
-    id="Hachikita" 
+    id="OfficialBusInformation_Kasumi_1212(en)" 
+>}}
+
+For participants staying in the Ojiro and Hachikita areas, Kami Town<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/OfficialBusInformation_HachiKita_1212(en).pdf" 
+    title="Download" 
+    id="OfficialBusInformation_HachiKita_1212(en)" 
 >}}
 
 ---
-## Distance from each access point to the race start
+## Distance from the Competition Venue to the Start Area
 
 **Walking time to the starting area (in minutes)**
 

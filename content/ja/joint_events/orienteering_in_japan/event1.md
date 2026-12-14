@@ -5,7 +5,8 @@ description: "沖縄美ら海水族館がある公園でスプリント競技を
 thumbnail: "" # assets/ または static/ 内のパス
 tags: ["Okinawa", "sprint"]
 params:
-  document: orienteering_in_japan/Bulletin1Okinawa27.pdf
+  document: Bulletin1.01Okinawa27.pdf
+  old_map: OldMap_Okinawa_OceanExpoPark.pdf
   contact: kenyatakano@gmail.com
   schedules:
     - start: 2027-05-29T11:00:00+09:00

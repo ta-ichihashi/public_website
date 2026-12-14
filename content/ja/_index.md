@@ -37,9 +37,10 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-14" >}}
+* [エントリー手順書](/ja/get_started/entry/#エントリー手順書)と[オフィシャルバス情報](/ja/travel/transportation/#公式バスのご案内要予約)を更新しました
 
 {{< badge title="2026-12-07" >}}
-
 * Orienteering in Japanに[京都宝ヶ池 TrailO](/joint_events/orienteering_in_japan/event3)を登録しました。
 
 {{< badge title="2026年11月28日" >}}
