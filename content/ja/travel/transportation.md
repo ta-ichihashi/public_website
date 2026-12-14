@@ -67,18 +67,51 @@ content_blocks:
 さらに、ハチ北宿泊エリア（ハチ北観光協会）とハチ高原（ハチ高原交流促進センター）は、これらのエリアに宿泊する乗客の出発地点として指定されています。イベント開催日には、これらの出発地点とイベント会場の間をバスが運行します。イベント開催日によってバスのルートが異なりますのでご注意ください。運営スケジュール（タイムテーブル）は宿泊施設の場所によって異なるため、登録締め切り後にイベントウェブサイトで発表されます。イベント当日の出発時間に基づいて使用するバスが指定される場合があります。
 
 ---
-公式バスルート（PDF・英語）
+公式バスルート（PDF）
 
 {{< fas file-pdf fa-2xl >}}
 {{< pdf-modal 
- file="/Transportation within the competition host region.pdf" 
+ file="/OfficialBusInformation_1212(ja).pdf" 
     title="Download" 
-    id="accommodation_information" 
+    id="OfficialBusInformation_1212(ja)" 
 >}}
 
+---
+## 宿泊地別交通情報
 
+八鹿および養父エリア滞在者、ならびに JR 八鹿駅利用者向け<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/OfficialBusInformation_Yoka_1212(ja).pdf" 
+    title="Download" 
+    id="OfficialBusInformation_Yoka_1212(ja)"
+>}}
 
-## 交通拠点からスタート地区までの距離について
+ハチ高原エリア滞在者向け<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/OfficialBusInformation_HachiKogen_1212(ja).pdf" 
+    title="Download" 
+    id="OfficialBusInformation_HachiKogen_1212(ja)"
+>}}
+
+香住地区滞在者および JR 香住駅利用者向け<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/OfficialBusInformation_Kasumi_1212(ja).pdf" 
+    title="Download" 
+    id="OfficialBusInformation_Kasumi_1212(ja)"
+>}}
+
+ハチ北民宿街滞在者向け<br>
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal 
+ file="/OfficialBusInformation_HachiKita_1212(ja).pdf" 
+    title="Download" 
+    id="OfficialBusInformation_HachiKita_1212(ja)"
+>}}
+
+## 会場からスタート地区までの距離について
 
 **スタート地区までの徒歩での所要時間（分）**
 

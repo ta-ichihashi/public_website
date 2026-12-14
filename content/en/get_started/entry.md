@@ -15,6 +15,11 @@ content_blocks:
 modules: ["mermaid"]
 ---
 
+# Entry Guide
+A brief PDF guide to the entry process is available. Please read it before proceeding.
+{{< fas file-pdf fa-2xl >}}
+{{< pdf-modal file="/EntryGuide1212(en).pdf" title="Open" id="EntryGuide1212(en)" >}}
+
 # Bulletins
 
 Bulletin 1 is updated as rev.3 at 16 Aug. 2026. {{< link "/competitions/bulletins">}} Please refer this page. {{< /link >}}

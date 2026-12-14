@@ -8,7 +8,7 @@ modules: ["mermaid"]
 # エントリー手順書
 このページのエントリー手順をPDFで簡潔にまとめています。まずはこちらをご覧ください。
 {{< fas file-pdf fa-2xl >}}
-{{< pdf-modal file="/entry_manual_1111.pdf" title="Open" id="entry_manual" >}}
+{{< pdf-modal file="/EntryGuide1212(ja).pdf" title="Open" id="EntryGuide1212(ja)" >}}
 
 また、エントリーの手順についてオンラインでの説明会を11/19(木), 12/4(金)の2日程で行います。以下のPDFをご覧ください。
 {{< fas file-pdf fa-2xl >}}
