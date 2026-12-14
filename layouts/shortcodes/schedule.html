@@ -3,6 +3,8 @@
 {{ $webLabel := .Page.Params.website_label }}
 {{ $docUrl := .Page.Params.document }}
 {{ $docLabel := .Page.Params.document_label }}
+{{ $oldMapUrl := .Page.Params.old_map }}
+{{ $oldMapLabel := .Page.Params.old_map_label }}
 {{ $contact := .Page.Params.contact }}
 {{ $contactLabel := .Page.Params.contact_label }}
 {{ $isJa := eq .Page.Language.Lang "ja" }}
@@ -10,12 +12,13 @@
 {{/* 多言語のデフォルトラベル設定 */}}
 {{ $defaultWebLabel := cond $isJa "イベント公式サイト" "Official Website" }}
 {{ $defaultDocLabel := cond $isJa "詳細資料（要項・PDF）" "Detailed Document" }}
+{{ $defaultOldMapLabel := cond $isJa "旧図" "Old Map" }}
 {{ $defaultContactLabel := cond $isJa "お問い合わせ" "Contact" }}
 {{ $defaultPlace := cond $isJa "場所未定" "Location TBD" }}
 
 <div class="my-4">
   {{/* ▼ 1. イベント公式サイト・詳細資料・問い合わせリンク */}}
-  {{ if or $webUrl $docUrl $contact }}
+    {{ if or $webUrl $docUrl $oldMapUrl $contact }}
     <div class="alert alert-light border d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 shadow-sm">
       <div class="d-flex align-items-center text-body-secondary small fw-bold">
         {{ partial "assets/icon.html" (dict "icon" "fas circle-info" "spacing" false "class" "text-primary fs-5 me-2") }}
@@ -37,6 +40,15 @@
           <a href="{{ . | relURL }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm d-inline-flex align-items-center">
             {{ partial "assets/icon.html" (dict "icon" "fas file-pdf" "spacing" false "class" "me-1") }}
             <span>{{ $docLabel | default $defaultDocLabel }}</span>
+            {{ partial "assets/icon.html" (dict "icon" "fas arrow-up-right-from-square" "spacing" false "class" "ms-1") }}
+          </a>
+        {{ end }}
+        
+        {{/* 旧図ボタン */}}
+        {{ with $oldMapUrl }}
+          <a href="{{ . | relURL }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm d-inline-flex align-items-center">
+            {{ partial "assets/icon.html" (dict "icon" "fas map" "spacing" false "class" "me-1") }}
+            <span>{{ $oldMapLabel | default $defaultOldMapLabel }}</span>
             {{ partial "assets/icon.html" (dict "icon" "fas arrow-up-right-from-square" "spacing" false "class" "ms-1") }}
           </a>
         {{ end }}

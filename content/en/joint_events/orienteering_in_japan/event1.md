@@ -4,7 +4,8 @@ date: 2027-05-29T11:00:00+09:00
 description: "The sprint competition will be held in the park where the Okinawa Churaumi Aquarium is located. Day 1 will include a new area."
 tags: ["Okinawa", "sprint"]
 params:
-  document: orienteering_in_japan/Bulletin1Okinawa27.pdf
+  document: Bulletin1.01Okinawa27.pdf
+  old_map: OldMap_Okinawa_OceanExpoPark.pdf
   contact: kenyatakano@gmail.com
   schedules:
     - start: 2027-05-29T11:00:00+09:00
